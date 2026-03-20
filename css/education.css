@@ -1,0 +1,36 @@
+body {
+  background-color:#2C5364;
+  font-family: Arial, sans-serif;
+  color:#FFFFFF;
+}
+
+h2 {
+  font-size: 30px;
+    padding: auto;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    font-family:  Calibri, 'Trebuchet MS', sans-serif;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+}
+
+table th, table td {
+  border: 1px solid#38BDF8;
+  padding: 10px;
+  text-align: left;
+}
+h3{
+    background-color: #3c768f;
+  color: white;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+ul {
+    font-family: Arial, Helvetica, sans-serif;
+}
