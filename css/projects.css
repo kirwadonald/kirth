@@ -3,9 +3,16 @@ body {
   color: #FFFFFF;
   font-family: Arial, sans-serif;
 }
+ h1{
+    font-size: 30px;
+    padding: auto;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    font-family:  Calibri, 'Trebuchet MS', sans-serif;
+}
 .cards {
-  font-family: arial;
-  display: flex;
+  display: left;
   gap: 20px;
   padding: 20px;
   justify-content: center;
@@ -18,27 +25,18 @@ body {
   width: 30%;
   border: 1px solid #ddd;
 }
+.card h2 {
+  font-family: georgia;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
 .card p{
-  font-size: 14px;
+  font-size: 10px;
   line-height: 1.6;
 }
+
 img{
   border: 1px  solid#1d8154;
   border-radius: 10px;
 }
- h1{
-    font-size: 30px;
-    padding: auto;
-    background-color: #222;
-    color: white;
-    text-align: center;
-    font-family:  Calibri, 'Trebuchet MS', sans-serif;
-}
-.card h2 {
-  font-family: georgia;
-  background-color: #3c768f;
-  color: white;
-  display: inline-block;
-  padding: 10px 10px;
-  border-radius: 8px;
-}
+
