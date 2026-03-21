@@ -5,18 +5,23 @@ body {
 }
 
 h2 {
-  margin: 20px;
+   font-size: 30px;
+    padding: auto;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    font-family:  Calibri, 'Trebuchet MS', sans-serif;
 }
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 15px;
+ grid-template-columns: repeat(auto-fit, minmax(200px, 1fr) );
+  gap: 10px;
   padding: 20px;
 }
 
 .gallery img {
   width: 100%;
-  border: 2px solid #ddd;
-  border-radius: 8px;
+  border: 1px solid#39baf1;;
+  border-radius: 15px;
 }

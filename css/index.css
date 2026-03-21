@@ -1,12 +1,17 @@
 body {
   background-color: #2C5364;
   color: #FFFFFF;
-  font-family: Arial, sans-serif;
+  font-family:roboto;
 }
 
 h1 {
   font-size: 30px;
   text-align: center;
+  font-family: poppins;
+}
+img{
+  border-radius: 10px;
+  
 }
 
 h3{
@@ -18,6 +23,7 @@ h2{
   display: inline-block;
   padding: 10px 20px;
   border-radius: 8px;
+  font-family: georgia;
 }
 p {
   font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
@@ -29,15 +35,14 @@ img {
   display: block;
   margin: 0 auto;
 }
-/* Cards container */
 .cards {
   display: flex;
   gap: 20px;
   padding: 20px;
   justify-content: center;
+  font-family: arial;
 }
 
-/* Individual card */
 .card {
   background-color: #f4f4f4;
   color:#2C5364;
@@ -47,13 +52,12 @@ img {
   border: 1px solid #ddd;
 }
 
-/* Card headings */
 .card h3 {
+  font-family: georgia;
   margin-bottom: 10px;
   font-size: 18px;
 }
 
-/* Card text */
 .card p, .card ul {
   font-size: 14px;
   line-height: 1.6;
